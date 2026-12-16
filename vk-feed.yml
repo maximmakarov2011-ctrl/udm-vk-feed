@@ -217,23 +217,6 @@
         <param name="Количество отсеков">7</param>
         <param name="Подходит для ящика">40, 45, 50, 55, 60</param>
       </offer>
-      <offer id="019f09ef-dcad-7648-b37c-39737580e91f" available="true">
-        <name>UDM GROUP Столик-поднос «Нежность»</name>
-        <url>https://udmgroup.ru/products/stolik-nezhnost-dlya-zavtraka-v-postel-100063</url>
-        <price>1090</price>
-        <oldprice>1790</oldprice>
-        <currencyId>RUB</currencyId>
-        <categoryId>17</categoryId>
-        <vendor>UDM GROUP</vendor>
-        <description>Деревянный столик-поднос для завтрака в постель. Выдерживает до 20 кг, складные ножки, бортики. Сделано в Ижевске.</description>
-        <picture>https://avatars.mds.yandex.net/get-yastore/18780052/5t7m92429nr2wfk9zq5dhdrvmx6mwhnc/x2560</picture>
-        <picture>https://avatars.mds.yandex.net/get-yastore/20918687/flfcfxd2nm8dplkb6nm58v7ckqdsrzg5/x2560</picture>
-        <picture>https://avatars.mds.yandex.net/get-yastore/20274467/ghpjftj9xj9gsfwr72cn8zdd6tb48wqw/x2560</picture>
-        <picture>https://avatars.mds.yandex.net/get-yastore/21044143/jzcnbkltf7wgl49txlfvkqpr848lm5xt/x2560</picture>
-        <picture>https://avatars.mds.yandex.net/get-yastore/21012869/w5kxzs7pp7txzssl6lgrckh8f8gjz66s/x2560</picture>
-        <param name="Максимальная нагрузка">20</param>
-        <param name="Материал изделия">береза</param>
-      </offer>
       <offer id="019f09ef-dd48-7648-b133-7cfa18fd7e35" available="true">
         <name>UDM GROUP Лоток раздвижной для приборов 45–60 см</name>
         <url>https://udmgroup.ru/products/lotok-dlya-stolovyh-priborov-razdvizhnoy-34-64h42sm-100067</url>
@@ -3598,14 +3581,14 @@
         <picture>https://avatars.mds.yandex.net/get-yastore/21553739/wwkzxsh7cwxrx8qbjlp5gjnhx9sqhvtz/x2560</picture>
       </offer>
       <offer id="01a1196d-f34c-7147-aacb-1c4b28ec3ea3" available="true">
-        <name>Детские санки с колёсами, голубой, UDM GROUP</name>
+        <name>Детские санки с колёсами, ремнём безопасности — зелёные</name>
         <url>https://udmgroup.ru/products/sanki-detskie-s-kolyesami-i-ploskimi-polozyami-sieyemnaya-spinka-remen-bezopasnosti-goluboiy-103180</url>
         <price>7710</price>
         <oldprice>9490</oldprice>
         <currencyId>RUB</currencyId>
         <categoryId>27</categoryId>
-        <description>Санки с выдвижными колёсами, ремнём безопасности, съёмной спинкой. Грузоподъёмность — до 25 кг.</description>
-        <picture>https://avatars.mds.yandex.net/get-yastore/21497181/d6h6sskbbzvn4hmf5vngn5r9lwgpcjvl/x2560</picture>
+        <description>Санки с выдвижными колёсами и плоскими полозьями. Есть ремень безопасности, грузоподъёмность до 25 кг.</description>
+        <picture>https://avatars.mds.yandex.net/get-yastore/21497181/zt9d5mcwl5zkk8gbp779qfzl2x4d2mdq/x2560</picture>
       </offer>
       <offer id="01a1196e-0846-7bb3-99c5-a3fd5edbd72b" available="true">
         <name>Детские санки с колёсами, алый, UDM GROUP</name>
